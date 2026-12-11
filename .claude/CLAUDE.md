@@ -36,6 +36,10 @@ Git history, is visible to anyone.
 5. Tests use synthetic, randomly generated fake credentials only, never real ones. Never print secret values in logs,
    reports, pull requests or chat; the workflow redacts all findings.
 6. Keep the existing design: one self-contained, mobile-friendly HTML file with inline styles.
+7. Versioning: the policy uses an effective date and a revision history instead of version numbers. Every change to
+   what the policy says updates the "Effective" date at the top (the day the change is published, i.e. merged) and
+   adds one plain-language line to the "Revision history" section in the same pull request. Editorial fixes that do
+   not change the meaning (typos, layout) need neither.
 
 ## Known history note
 The first commit of this repository contains an internal file location (not a credential). It was removed from the
